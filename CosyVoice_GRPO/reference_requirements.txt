@@ -1,0 +1,87 @@
+# Pinned reference environment for this CV2/CV3 training recipe.
+# Python: 3.12.13
+# CUDA/PyTorch stack: CUDA 13.0, torch 2.11.0, vLLM 0.25.1
+#
+# This file pins the direct runtime packages used by the CV2/CV3 training code.
+# Transitive dependencies are resolved by pip. Local editable packages are
+# installed separately by run_environments.sh.
+#
+# This recipe uses numpy==1.26.4 for the CosyVoice audio stack, while the
+# bundled modified veRL metadata declares numpy>=2.0.0. run_environments.sh
+# installs the bundled veRL with --no-deps to preserve these pinned versions.
+
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+torch==2.11.0+cu130
+torchaudio==2.11.0+cu130
+torchvision==0.26.0+cu130
+torchdata==0.11.0
+triton==3.6.0
+vllm==0.25.1
+
+accelerate==1.14.0
+codetiming==1.4.0
+datasets==2.18.0
+dill==0.3.8
+fastapi==0.136.3
+fastapi-cli==0.0.32
+gdown==5.1.0
+gradio==6.22.0
+grpcio==1.83.0
+hydra-core==1.3.2
+jiwer==4.0.0
+librosa==0.10.2
+math-verify==0.9.0
+numpy==1.26.4
+packaging==25.0
+pandas==3.0.5
+peft==0.20.0
+pyarrow==25.0.0
+pybind11==3.1.0
+pydantic==2.13.4
+pylatexenc==2.11
+ray[default]==2.56.1
+requests==2.34.2
+ruamel.yaml==0.18.17
+safetensors==0.8.0
+scipy==1.17.1
+sentencepiece==0.2.2
+tensorboard==2.21.0
+tensordict==0.10.0
+tqdm==4.70.0
+TransferQueue==0.1.8
+transformers==5.10.4
+uvicorn==0.52.1
+wandb==0.28.1
+
+# CosyVoice and audio stack
+conformer==0.3.2
+diffusers==0.29.0
+HyperPyYAML==1.2.3
+inflect==7.3.1
+lightning==2.6.5
+matplotlib==3.11.1
+modelscope==1.18.0
+networkx==3.1
+onnx==1.16.0
+onnxruntime==1.28.0
+onnxruntime-gpu==1.28.0
+openai-whisper==20250625
+protobuf==6.33.6
+pypinyin==0.55.0
+pyworld==0.3.4
+rich==13.7.1
+s3tokenizer==0.3.0
+soundfile==0.12.1
+wget==3.2
+zhon==2.1.1
+
+# Reward servers
+funasr==1.1.6
+nvidia-pytriton==0.7.0
+
+# Installed separately by run_environments.sh:
+# flash-attn==2.8.3                  (requires --no-build-isolation)
+# verl==0.9.0.dev0                  (bundled modified ./verl, editable)
+# OmniSenseVoice==0.2.0             (PytritonSenseVoice editable source)
+# flashcosyvoice==0.0.1             (FlashCosyVoice editable source)
