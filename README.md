@@ -3,7 +3,7 @@
 
 <p align="center">
   📄 <a href="https://arxiv.org/pdf/2603.16483">Paper</a> |  
-  🤗 <a href="https://huggingface.co/datasets/ak0255/Synthesis_SER">Dataset </a>
+  🤗 <a href="https://huggingface.co/datasets/zhs965002973/De-biased-Reward-Optimization">Dataset </a>
 </p>
 
 <h3 align="center"> A framework for enhancing the emotional expression capability of TTS models </h3>
