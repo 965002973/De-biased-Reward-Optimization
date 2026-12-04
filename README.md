@@ -3,7 +3,7 @@
 <h4 align="center">Jingbo Zhu, Zhengtao Yu, Tong Xiao</h4>
 
 <p align="center">
-  📄 <a href="https://arxiv.org/pdf/2603.16483">Paper</a> |  
+  📄 <a href="https://arxiv.org/html/2612.01849">Paper</a> |  
   🤗 <a href="https://huggingface.co/datasets/zhs965002973/De-biased-Reward-Optimization">Dataset </a>
 </p>
 
