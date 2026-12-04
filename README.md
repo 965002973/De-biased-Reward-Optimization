@@ -1,5 +1,6 @@
 <h1 align="center"> Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech</h1>
-<h4 align="center"> Haishu Zhao, Yuan Ge, Bingsen Zhou, Bingyu Liu, AoKai Hao, Junxiang Zhang, Kaiyang Ye, Chenglong Wang, Jingbo Zhu, Zhengtao Yu, Tong Xiao</h4>
+<h4 align="center"> Haishu Zhao, Yuan Ge, Bingsen Zhou, Bingyu Liu, AoKai Hao, Junxiang Zhang, Kaiyang Ye, Chenglong Wang</h4>
+<h4 align="center">Jingbo Zhu, Zhengtao Yu, Tong Xiao</h4>
 
 <p align="center">
   📄 <a href="https://arxiv.org/pdf/2603.16483">Paper</a> |  
